@@ -1,4 +1,15 @@
 {
+  "2026-11-28": {
+    "puzzleNum": 240,
+    "easy": {
+      "start": "Custom House for ExCel",
+      "end": "Earl's Court"
+    },
+    "hard": {
+      "start": "Tufnell Park",
+      "end": "Manor House"
+    }
+  },
   "2026-11-27": {
     "puzzleNum": 239,
     "easy": {
@@ -514,17 +525,6 @@
     "hard": {
       "start": "Mornington Crescent",
       "end": "Turnham Green"
-    }
-  },
-  "2026-11-28": {
-    "puzzleNum": 240,
-    "easy": {
-      "start": "Custom House for ExCel",
-      "end": "Earl's Court"
-    },
-    "hard": {
-      "start": "Tufnell Park",
-      "end": "Manor House"
     }
   },
   "2026-11-29": {
@@ -1504,6 +1504,17 @@
     "hard": {
       "start": "Old Street",
       "end": "Maida Vale"
+    }
+  },
+  "2027-02-26": {
+    "puzzleNum": 330,
+    "easy": {
+      "start": "Earl's Court",
+      "end": "Swiss Cottage"
+    },
+    "hard": {
+      "start": "High Street Kensington",
+      "end": "New Cross Gate"
     }
   }
 }

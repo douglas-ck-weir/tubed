@@ -1,12 +1,12 @@
 {
-  "date": "2026-11-28",
-  "puzzleNum": 240,
+  "date": "2026-11-29",
+  "puzzleNum": 241,
   "easy": {
-    "start": "Custom House for ExCel",
-    "end": "Earl's Court"
+    "start": "West Hampstead",
+    "end": "Russell Square"
   },
   "hard": {
-    "start": "Tufnell Park",
-    "end": "Manor House"
+    "start": "London City Airport",
+    "end": "Surrey Quays"
   }
 }
