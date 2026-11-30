@@ -1,12 +1,12 @@
 {
-  "date": "2026-11-29",
-  "puzzleNum": 241,
+  "date": "2026-11-30",
+  "puzzleNum": 242,
   "easy": {
-    "start": "West Hampstead",
-    "end": "Russell Square"
+    "start": "Aldgate",
+    "end": "Highbury & Islington"
   },
   "hard": {
-    "start": "London City Airport",
-    "end": "Surrey Quays"
+    "start": "Richmond",
+    "end": "Angel"
   }
 }
