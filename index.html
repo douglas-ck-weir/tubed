@@ -2795,6 +2795,9 @@ const OSI_PAIRS = [
   {a:'Bank',                      b:'Cannon Street',               aToB:14, bToA:14},
   {a:'Bayswater',                 b:'Queensway',                   aToB: 7, bToA: 7},
   {a:'Bond Street',               b:'Oxford Circus',               aToB:14, bToA:14},
+  // Bow Church (DLR) <-> Bow Road (District/H&C). On TfL's official OSI list
+  // (fare allowance 15). 6 min is TfL's own walking leg (0.2 mi) for this link.
+  {a:'Bow Church',                b:'Bow Road',                    aToB: 6, bToA: 6},
   {a:'Caledonian Road',           b:'Caledonian Road & Barnsbury', aToB:10, bToA:10},
   {a:'Camden Road',               b:'Camden Town',                 aToB:18, bToA:18},
   {a:'Clapham High Street',       b:'Clapham North',               aToB:10, bToA:10},
@@ -6108,7 +6111,7 @@ function _dayLabel(key) {
 // SCORING_VERSION deliberately NOT bumped, following every precedent above
 // — it gates the result-card snapshot, protecting anyone who already solved
 // under the old number once this does go live.
-const PUZZLE_CACHE_KEY = 'tubepzl_puzzles_cache_v23';
+const PUZZLE_CACHE_KEY = 'tubepzl_puzzles_cache_v24';
 function _getCachedPuzzle(date, mode) {
   try {
     const c = JSON.parse(localStorage.getItem(PUZZLE_CACHE_KEY) || 'null');

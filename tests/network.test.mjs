@@ -916,6 +916,29 @@ test('no two NETWORK stations share coordinates without being connected', () => 
   }
 });
 
+// ── Bow Road <-> Bow Church OSI ────────────────────────────────────────────
+// Player-reported gap (puzzle #235, ten reports). It is on TfL's official OSI
+// list. 6 min is TfL's own walking leg for the link (0.2 mi). The OSI checks
+// above only prove station names exist, so nothing else would notice this pair
+// being deleted or its time drifting.
+
+test('Bow Road <-> Bow Church OSI exists, symmetric, 6 min', () => {
+  const p = OSI_PAIRS.find(x =>
+    (x.a === 'Bow Church' && x.b === 'Bow Road') || (x.a === 'Bow Road' && x.b === 'Bow Church'));
+  truthy(p, 'Bow Road <-> Bow Church missing from OSI_PAIRS');
+  eq(p.aToB, 6, 'aToB');
+  eq(p.bToA, 6, 'bToA');
+});
+
+test('Langdon Park -> Bow Road: the cheapest route walks Bow Church -> Bow Road', () => {
+  const routes = dijkstra(buildGraph(), 'Langdon Park', 'Bow Road');
+  truthy(routes.length, 'no routes returned');
+  const best = routes[0];
+  truthy(best.legs.some(l => l.line === 'Walk' && l.from === 'Bow Church' && l.to === 'Bow Road'),
+    'cheapest route does not use the Bow walk: ' +
+    best.legs.map(l => `${l.line}:${l.from}>${l.to}`).join(' | '));
+});
+
 // ── Report ─────────────────────────────────────────────────────────────────
 
 const passed = results.filter(r => r.ok).length;
