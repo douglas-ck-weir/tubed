@@ -140,9 +140,18 @@ test('every published optimal\'s legs + interchanges sum to its total', () => {
   for (const { inst, optimal } of solved) {
     if (!optimal || !optimal.interchanges) continue;
     checked++;
-    let sum = optimal.legs.reduce((a, l) => a + l.mins, 0);
-    for (const ic of optimal.interchanges) if (ic) sum += ic.mins;
-    if (optimal.originTransfer) sum += optimal.originTransfer.mins;
+    // Check the breakdown the PLAYER sees, not the raw pickOptimal object. The
+    // result card re-scores the optimal through scoreLegs(legs, start), and only
+    // that result carries `originTransfer` (the walk from the puzzle's start
+    // station to wherever the first leg really boards, e.g. Bank -> Monument).
+    // The raw object never has it, so summing the raw rows silently dropped that
+    // walk and flagged 2027-02-27 Bank -> Dalston Kingsland (29 vs 25) even though
+    // the card was correct. The total is compared to optimal.mins so a scorer
+    // that stopped charging the origin walk would still be caught.
+    const shown = T.scoreLegs(optimal.legs, inst.start);
+    let sum = shown.legs.reduce((a, l) => a + l.mins, 0);
+    for (const ic of shown.interchanges) if (ic) sum += ic.mins;
+    if (shown.originTransfer) sum += shown.originTransfer.mins;
     if (sum !== optimal.mins) {
       bad.push(`${inst.date} ${inst.mode}: ${inst.start} -> ${inst.end} total=${optimal.mins} but rows sum to ${sum}`);
     }
