@@ -1,12 +1,12 @@
 {
-  "date": "2026-11-30",
-  "puzzleNum": 242,
+  "date": "2026-12-01",
+  "puzzleNum": 243,
   "easy": {
-    "start": "Aldgate",
-    "end": "Highbury & Islington"
+    "start": "Mornington Crescent",
+    "end": "Kensal Green"
   },
   "hard": {
-    "start": "Richmond",
-    "end": "Angel"
+    "start": "New Cross Gate",
+    "end": "Shepherd's Bush Market"
   }
 }
