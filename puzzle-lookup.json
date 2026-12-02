@@ -1,4 +1,15 @@
 {
+  "2026-12-01": {
+    "puzzleNum": 243,
+    "easy": {
+      "start": "Mornington Crescent",
+      "end": "Kensal Green"
+    },
+    "hard": {
+      "start": "New Cross Gate",
+      "end": "Shepherd's Bush Market"
+    }
+  },
   "2026-11-30": {
     "puzzleNum": 242,
     "easy": {
@@ -547,17 +558,6 @@
     "hard": {
       "start": "Mornington Crescent",
       "end": "Turnham Green"
-    }
-  },
-  "2026-12-01": {
-    "puzzleNum": 243,
-    "easy": {
-      "start": "Mornington Crescent",
-      "end": "Kensal Green"
-    },
-    "hard": {
-      "start": "New Cross Gate",
-      "end": "Shepherd's Bush Market"
     }
   },
   "2026-12-02": {
@@ -1537,6 +1537,17 @@
     "hard": {
       "start": "Chiswick Park",
       "end": "Kentish Town"
+    }
+  },
+  "2027-03-01": {
+    "puzzleNum": 333,
+    "easy": {
+      "start": "Blackfriars",
+      "end": "East Acton"
+    },
+    "hard": {
+      "start": "North Acton",
+      "end": "Pontoon Dock"
     }
   }
 }

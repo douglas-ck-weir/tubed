@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-01",
-  "puzzleNum": 243,
+  "date": "2026-12-02",
+  "puzzleNum": 244,
   "easy": {
-    "start": "Mornington Crescent",
-    "end": "Kensal Green"
+    "start": "Paddington",
+    "end": "Clapham North"
   },
   "hard": {
-    "start": "New Cross Gate",
-    "end": "Shepherd's Bush Market"
+    "start": "Bounds Green",
+    "end": "East Ham"
   }
 }
