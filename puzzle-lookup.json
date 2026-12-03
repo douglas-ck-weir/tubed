@@ -1,4 +1,15 @@
 {
+  "2026-12-02": {
+    "puzzleNum": 244,
+    "easy": {
+      "start": "Paddington",
+      "end": "Clapham North"
+    },
+    "hard": {
+      "start": "Bounds Green",
+      "end": "East Ham"
+    }
+  },
   "2026-12-01": {
     "puzzleNum": 243,
     "easy": {
@@ -558,17 +569,6 @@
     "hard": {
       "start": "Mornington Crescent",
       "end": "Turnham Green"
-    }
-  },
-  "2026-12-02": {
-    "puzzleNum": 244,
-    "easy": {
-      "start": "Paddington",
-      "end": "Clapham North"
-    },
-    "hard": {
-      "start": "Bounds Green",
-      "end": "East Ham"
     }
   },
   "2026-12-03": {
@@ -1548,6 +1548,17 @@
     "hard": {
       "start": "North Acton",
       "end": "Pontoon Dock"
+    }
+  },
+  "2027-03-02": {
+    "puzzleNum": 334,
+    "easy": {
+      "start": "Blackhorse Road",
+      "end": "Wimbledon"
+    },
+    "hard": {
+      "start": "Surrey Quays",
+      "end": "Gloucester Road"
     }
   }
 }

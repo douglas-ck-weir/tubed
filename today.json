@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-02",
-  "puzzleNum": 244,
+  "date": "2026-12-03",
+  "puzzleNum": 245,
   "easy": {
-    "start": "Paddington",
-    "end": "Clapham North"
+    "start": "Kilburn Park",
+    "end": "Latimer Road"
   },
   "hard": {
-    "start": "Bounds Green",
-    "end": "East Ham"
+    "start": "Stratford International",
+    "end": "Stonebridge Park"
   }
 }
