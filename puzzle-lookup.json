@@ -1,4 +1,15 @@
 {
+  "2026-12-03": {
+    "puzzleNum": 245,
+    "easy": {
+      "start": "Kilburn Park",
+      "end": "Latimer Road"
+    },
+    "hard": {
+      "start": "Stratford International",
+      "end": "Stonebridge Park"
+    }
+  },
   "2026-12-02": {
     "puzzleNum": 244,
     "easy": {
@@ -569,17 +580,6 @@
     "hard": {
       "start": "Mornington Crescent",
       "end": "Turnham Green"
-    }
-  },
-  "2026-12-03": {
-    "puzzleNum": 245,
-    "easy": {
-      "start": "Kilburn Park",
-      "end": "Latimer Road"
-    },
-    "hard": {
-      "start": "Stratford International",
-      "end": "Stonebridge Park"
     }
   },
   "2026-12-04": {
@@ -1559,6 +1559,17 @@
     "hard": {
       "start": "Surrey Quays",
       "end": "Gloucester Road"
+    }
+  },
+  "2027-03-03": {
+    "puzzleNum": 335,
+    "easy": {
+      "start": "Highgate",
+      "end": "Custom House for ExCel"
+    },
+    "hard": {
+      "start": "Shadwell",
+      "end": "Willesden Junction"
     }
   }
 }

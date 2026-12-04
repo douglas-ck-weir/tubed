@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-03",
-  "puzzleNum": 245,
+  "date": "2026-12-04",
+  "puzzleNum": 246,
   "easy": {
-    "start": "Kilburn Park",
-    "end": "Latimer Road"
+    "start": "Notting Hill Gate",
+    "end": "Harrow & Wealdstone"
   },
   "hard": {
-    "start": "Stratford International",
-    "end": "Stonebridge Park"
+    "start": "Wood Green",
+    "end": "Warwick Avenue"
   }
 }
