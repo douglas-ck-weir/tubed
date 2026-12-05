@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-04",
-  "puzzleNum": 246,
+  "date": "2026-12-05",
+  "puzzleNum": 247,
   "easy": {
-    "start": "Notting Hill Gate",
-    "end": "Harrow & Wealdstone"
+    "start": "Maida Vale",
+    "end": "St. John's Wood"
   },
   "hard": {
-    "start": "Wood Green",
-    "end": "Warwick Avenue"
+    "start": "Holland Park",
+    "end": "Old Street"
   }
 }

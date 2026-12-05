@@ -1,4 +1,15 @@
 {
+  "2026-12-04": {
+    "puzzleNum": 246,
+    "easy": {
+      "start": "Notting Hill Gate",
+      "end": "Harrow & Wealdstone"
+    },
+    "hard": {
+      "start": "Wood Green",
+      "end": "Warwick Avenue"
+    }
+  },
   "2026-12-03": {
     "puzzleNum": 245,
     "easy": {
@@ -580,17 +591,6 @@
     "hard": {
       "start": "Mornington Crescent",
       "end": "Turnham Green"
-    }
-  },
-  "2026-12-04": {
-    "puzzleNum": 246,
-    "easy": {
-      "start": "Notting Hill Gate",
-      "end": "Harrow & Wealdstone"
-    },
-    "hard": {
-      "start": "Wood Green",
-      "end": "Warwick Avenue"
     }
   },
   "2026-12-05": {
@@ -1570,6 +1570,17 @@
     "hard": {
       "start": "Shadwell",
       "end": "Willesden Junction"
+    }
+  },
+  "2027-03-04": {
+    "puzzleNum": 336,
+    "easy": {
+      "start": "Charing Cross",
+      "end": "Plaistow"
+    },
+    "hard": {
+      "start": "Limehouse",
+      "end": "Vauxhall"
     }
   }
 }
