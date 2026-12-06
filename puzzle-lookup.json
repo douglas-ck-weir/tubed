@@ -1,4 +1,15 @@
 {
+  "2026-12-05": {
+    "puzzleNum": 247,
+    "easy": {
+      "start": "Maida Vale",
+      "end": "St. John's Wood"
+    },
+    "hard": {
+      "start": "Holland Park",
+      "end": "Old Street"
+    }
+  },
   "2026-12-04": {
     "puzzleNum": 246,
     "easy": {
@@ -591,17 +602,6 @@
     "hard": {
       "start": "Mornington Crescent",
       "end": "Turnham Green"
-    }
-  },
-  "2026-12-05": {
-    "puzzleNum": 247,
-    "easy": {
-      "start": "Maida Vale",
-      "end": "St. John's Wood"
-    },
-    "hard": {
-      "start": "Holland Park",
-      "end": "Old Street"
     }
   },
   "2026-12-06": {
@@ -1581,6 +1581,17 @@
     "hard": {
       "start": "Limehouse",
       "end": "Vauxhall"
+    }
+  },
+  "2027-03-05": {
+    "puzzleNum": 337,
+    "easy": {
+      "start": "Stonebridge Park",
+      "end": "Bromley-by-Bow"
+    },
+    "hard": {
+      "start": "Wood Green",
+      "end": "Canada Water"
     }
   }
 }

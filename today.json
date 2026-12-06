@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-05",
-  "puzzleNum": 247,
+  "date": "2026-12-06",
+  "puzzleNum": 248,
   "easy": {
-    "start": "Maida Vale",
-    "end": "St. John's Wood"
+    "start": "Wembley Central",
+    "end": "Moorgate"
   },
   "hard": {
-    "start": "Holland Park",
-    "end": "Old Street"
+    "start": "Hampstead",
+    "end": "Hyde Park Corner"
   }
 }
