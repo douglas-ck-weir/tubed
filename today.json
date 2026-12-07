@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-06",
-  "puzzleNum": 248,
+  "date": "2026-12-07",
+  "puzzleNum": 249,
   "easy": {
-    "start": "Wembley Central",
-    "end": "Moorgate"
+    "start": "Southfields",
+    "end": "Seven Sisters"
   },
   "hard": {
-    "start": "Hampstead",
-    "end": "Hyde Park Corner"
+    "start": "Great Portland Street",
+    "end": "Pontoon Dock"
   }
 }

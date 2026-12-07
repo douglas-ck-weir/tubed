@@ -1,4 +1,15 @@
 {
+  "2026-12-06": {
+    "puzzleNum": 248,
+    "easy": {
+      "start": "Wembley Central",
+      "end": "Moorgate"
+    },
+    "hard": {
+      "start": "Hampstead",
+      "end": "Hyde Park Corner"
+    }
+  },
   "2026-12-05": {
     "puzzleNum": 247,
     "easy": {
@@ -602,17 +613,6 @@
     "hard": {
       "start": "Mornington Crescent",
       "end": "Turnham Green"
-    }
-  },
-  "2026-12-06": {
-    "puzzleNum": 248,
-    "easy": {
-      "start": "Wembley Central",
-      "end": "Moorgate"
-    },
-    "hard": {
-      "start": "Hampstead",
-      "end": "Hyde Park Corner"
     }
   },
   "2026-12-07": {
@@ -1592,6 +1592,17 @@
     "hard": {
       "start": "Wood Green",
       "end": "Canada Water"
+    }
+  },
+  "2027-03-06": {
+    "puzzleNum": 338,
+    "easy": {
+      "start": "Notting Hill Gate",
+      "end": "Lewisham"
+    },
+    "hard": {
+      "start": "East India",
+      "end": "Sloane Square"
     }
   }
 }
