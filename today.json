@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-07",
-  "puzzleNum": 249,
+  "date": "2026-12-08",
+  "puzzleNum": 250,
   "easy": {
-    "start": "Southfields",
-    "end": "Seven Sisters"
+    "start": "Queensway",
+    "end": "Stepney Green"
   },
   "hard": {
-    "start": "Great Portland Street",
-    "end": "Pontoon Dock"
+    "start": "Caledonian Road",
+    "end": "Lewisham"
   }
 }

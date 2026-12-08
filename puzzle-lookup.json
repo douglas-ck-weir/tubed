@@ -1,4 +1,15 @@
 {
+  "2026-12-07": {
+    "puzzleNum": 249,
+    "easy": {
+      "start": "Southfields",
+      "end": "Seven Sisters"
+    },
+    "hard": {
+      "start": "Great Portland Street",
+      "end": "Pontoon Dock"
+    }
+  },
   "2026-12-06": {
     "puzzleNum": 248,
     "easy": {
@@ -613,17 +624,6 @@
     "hard": {
       "start": "Mornington Crescent",
       "end": "Turnham Green"
-    }
-  },
-  "2026-12-07": {
-    "puzzleNum": 249,
-    "easy": {
-      "start": "Southfields",
-      "end": "Seven Sisters"
-    },
-    "hard": {
-      "start": "Great Portland Street",
-      "end": "Pontoon Dock"
     }
   },
   "2026-12-08": {
@@ -1603,6 +1603,17 @@
     "hard": {
       "start": "East India",
       "end": "Sloane Square"
+    }
+  },
+  "2027-03-07": {
+    "puzzleNum": 339,
+    "easy": {
+      "start": "Embankment",
+      "end": "Canary Wharf"
+    },
+    "hard": {
+      "start": "Marble Arch",
+      "end": "Arsenal"
     }
   }
 }
