@@ -1,4 +1,15 @@
 {
+  "2026-12-08": {
+    "puzzleNum": 250,
+    "easy": {
+      "start": "Queensway",
+      "end": "Stepney Green"
+    },
+    "hard": {
+      "start": "Caledonian Road",
+      "end": "Lewisham"
+    }
+  },
   "2026-12-07": {
     "puzzleNum": 249,
     "easy": {
@@ -624,17 +635,6 @@
     "hard": {
       "start": "Mornington Crescent",
       "end": "Turnham Green"
-    }
-  },
-  "2026-12-08": {
-    "puzzleNum": 250,
-    "easy": {
-      "start": "Queensway",
-      "end": "Stepney Green"
-    },
-    "hard": {
-      "start": "Caledonian Road",
-      "end": "Lewisham"
     }
   },
   "2026-12-09": {
@@ -1614,6 +1614,17 @@
     "hard": {
       "start": "Marble Arch",
       "end": "Arsenal"
+    }
+  },
+  "2027-03-08": {
+    "puzzleNum": 340,
+    "easy": {
+      "start": "Hyde Park Corner",
+      "end": "West Hampstead"
+    },
+    "hard": {
+      "start": "Bounds Green",
+      "end": "Mornington Crescent"
     }
   }
 }

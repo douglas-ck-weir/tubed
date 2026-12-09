@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-08",
-  "puzzleNum": 250,
+  "date": "2026-12-09",
+  "puzzleNum": 251,
   "easy": {
-    "start": "Queensway",
-    "end": "Stepney Green"
+    "start": "Wood Lane",
+    "end": "Borough"
   },
   "hard": {
-    "start": "Caledonian Road",
-    "end": "Lewisham"
+    "start": "Hammersmith",
+    "end": "Hendon Central"
   }
 }
