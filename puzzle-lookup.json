@@ -1,4 +1,15 @@
 {
+  "2026-12-09": {
+    "puzzleNum": 251,
+    "easy": {
+      "start": "Wood Lane",
+      "end": "Borough"
+    },
+    "hard": {
+      "start": "Hammersmith",
+      "end": "Hendon Central"
+    }
+  },
   "2026-12-08": {
     "puzzleNum": 250,
     "easy": {
@@ -635,17 +646,6 @@
     "hard": {
       "start": "Mornington Crescent",
       "end": "Turnham Green"
-    }
-  },
-  "2026-12-09": {
-    "puzzleNum": 251,
-    "easy": {
-      "start": "Wood Lane",
-      "end": "Borough"
-    },
-    "hard": {
-      "start": "Hammersmith",
-      "end": "Hendon Central"
     }
   },
   "2026-12-10": {
@@ -1625,6 +1625,17 @@
     "hard": {
       "start": "Bounds Green",
       "end": "Mornington Crescent"
+    }
+  },
+  "2027-03-09": {
+    "puzzleNum": 341,
+    "easy": {
+      "start": "Kensington (Olympia)",
+      "end": "Maida Vale"
+    },
+    "hard": {
+      "start": "East Acton",
+      "end": "Crystal Palace"
     }
   }
 }

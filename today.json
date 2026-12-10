@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-09",
-  "puzzleNum": 251,
+  "date": "2026-12-10",
+  "puzzleNum": 252,
   "easy": {
-    "start": "Wood Lane",
-    "end": "Borough"
+    "start": "Kennington",
+    "end": "Green Park"
   },
   "hard": {
-    "start": "Hammersmith",
-    "end": "Hendon Central"
+    "start": "Harlesden",
+    "end": "Clapham South"
   }
 }
