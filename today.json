@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-10",
-  "puzzleNum": 252,
+  "date": "2026-12-11",
+  "puzzleNum": 253,
   "easy": {
-    "start": "Kennington",
-    "end": "Green Park"
+    "start": "Oval",
+    "end": "Stonebridge Park"
   },
   "hard": {
-    "start": "Harlesden",
-    "end": "Clapham South"
+    "start": "Colliers Wood",
+    "end": "London City Airport"
   }
 }

@@ -1,4 +1,15 @@
 {
+  "2026-12-10": {
+    "puzzleNum": 252,
+    "easy": {
+      "start": "Kennington",
+      "end": "Green Park"
+    },
+    "hard": {
+      "start": "Harlesden",
+      "end": "Clapham South"
+    }
+  },
   "2026-12-09": {
     "puzzleNum": 251,
     "easy": {
@@ -646,17 +657,6 @@
     "hard": {
       "start": "Mornington Crescent",
       "end": "Turnham Green"
-    }
-  },
-  "2026-12-10": {
-    "puzzleNum": 252,
-    "easy": {
-      "start": "Kennington",
-      "end": "Green Park"
-    },
-    "hard": {
-      "start": "Harlesden",
-      "end": "Clapham South"
     }
   },
   "2026-12-11": {
@@ -1636,6 +1636,17 @@
     "hard": {
       "start": "East Acton",
       "end": "Crystal Palace"
+    }
+  },
+  "2027-03-10": {
+    "puzzleNum": 342,
+    "easy": {
+      "start": "Hackney Central",
+      "end": "North Greenwich"
+    },
+    "hard": {
+      "start": "Neasden",
+      "end": "Clapham Common"
     }
   }
 }
