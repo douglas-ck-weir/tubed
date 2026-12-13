@@ -1,4 +1,15 @@
 {
+  "2026-12-12": {
+    "puzzleNum": 254,
+    "easy": {
+      "start": "Walthamstow Central",
+      "end": "Brent Cross"
+    },
+    "hard": {
+      "start": "Chancery Lane",
+      "end": "Stamford Brook"
+    }
+  },
   "2026-12-11": {
     "puzzleNum": 253,
     "easy": {
@@ -646,28 +657,6 @@
     "hard": {
       "start": "Piccadilly Circus",
       "end": "Archway"
-    }
-  },
-  "2026-10-13": {
-    "puzzleNum": 194,
-    "easy": {
-      "start": "Stepney Green",
-      "end": "Kilburn Park"
-    },
-    "hard": {
-      "start": "North Acton",
-      "end": "London City Airport"
-    }
-  },
-  "2026-12-12": {
-    "puzzleNum": 254,
-    "easy": {
-      "start": "Walthamstow Central",
-      "end": "Brent Cross"
-    },
-    "hard": {
-      "start": "Chancery Lane",
-      "end": "Stamford Brook"
     }
   },
   "2026-12-13": {
@@ -1647,6 +1636,17 @@
     "hard": {
       "start": "Piccadilly Circus",
       "end": "South Wimbledon"
+    }
+  },
+  "2027-03-12": {
+    "puzzleNum": 344,
+    "easy": {
+      "start": "Leyton",
+      "end": "Finchley Road"
+    },
+    "hard": {
+      "start": "Hanger Lane",
+      "end": "New Cross Gate"
     }
   }
 }

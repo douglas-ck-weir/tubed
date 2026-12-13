@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-12",
-  "puzzleNum": 254,
+  "date": "2026-12-13",
+  "puzzleNum": 255,
   "easy": {
-    "start": "Walthamstow Central",
-    "end": "Brent Cross"
+    "start": "Custom House for ExCel",
+    "end": "Edgware Road"
   },
   "hard": {
-    "start": "Chancery Lane",
-    "end": "Stamford Brook"
+    "start": "St. John's Wood",
+    "end": "Warren Street"
   }
 }
