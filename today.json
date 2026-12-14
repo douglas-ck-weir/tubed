@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-13",
-  "puzzleNum": 255,
+  "date": "2026-12-14",
+  "puzzleNum": 256,
   "easy": {
-    "start": "Custom House for ExCel",
-    "end": "Edgware Road"
+    "start": "Holloway Road",
+    "end": "Oxford Circus"
   },
   "hard": {
-    "start": "St. John's Wood",
-    "end": "Warren Street"
+    "start": "Northfields",
+    "end": "Stockwell"
   }
 }
