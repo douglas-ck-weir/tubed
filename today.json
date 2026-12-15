@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-14",
-  "puzzleNum": 256,
+  "date": "2026-12-15",
+  "puzzleNum": 257,
   "easy": {
-    "start": "Holloway Road",
-    "end": "Oxford Circus"
+    "start": "Preston Road",
+    "end": "Canning Town"
   },
   "hard": {
-    "start": "Northfields",
-    "end": "Stockwell"
+    "start": "Greenwich",
+    "end": "Harrow on the Hill"
   }
 }
