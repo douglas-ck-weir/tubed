@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-15",
-  "puzzleNum": 257,
+  "date": "2026-12-16",
+  "puzzleNum": 258,
   "easy": {
-    "start": "Preston Road",
-    "end": "Canning Town"
+    "start": "South Ealing",
+    "end": "St. Paul's"
   },
   "hard": {
-    "start": "Greenwich",
-    "end": "Harrow on the Hill"
+    "start": "Kilburn Park",
+    "end": "Kentish Town"
   }
 }
