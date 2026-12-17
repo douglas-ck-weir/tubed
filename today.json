@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-16",
-  "puzzleNum": 258,
+  "date": "2026-12-17",
+  "puzzleNum": 259,
   "easy": {
-    "start": "South Ealing",
-    "end": "St. Paul's"
+    "start": "Dalston Kingsland",
+    "end": "Bethnal Green"
   },
   "hard": {
-    "start": "Kilburn Park",
-    "end": "Kentish Town"
+    "start": "Limehouse",
+    "end": "Leytonstone"
   }
 }
