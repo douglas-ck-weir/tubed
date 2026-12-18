@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-17",
-  "puzzleNum": 259,
+  "date": "2026-12-18",
+  "puzzleNum": 260,
   "easy": {
-    "start": "Dalston Kingsland",
-    "end": "Bethnal Green"
+    "start": "Golders Green",
+    "end": "Bond Street"
   },
   "hard": {
-    "start": "Limehouse",
-    "end": "Leytonstone"
+    "start": "Acton Town",
+    "end": "Wembley Central"
   }
 }
