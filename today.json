@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-18",
-  "puzzleNum": 260,
+  "date": "2026-12-19",
+  "puzzleNum": 261,
   "easy": {
-    "start": "Golders Green",
-    "end": "Bond Street"
+    "start": "Chalk Farm",
+    "end": "Stonebridge Park"
   },
   "hard": {
-    "start": "Acton Town",
-    "end": "Wembley Central"
+    "start": "Ravenscourt Park",
+    "end": "Colliers Wood"
   }
 }
