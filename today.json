@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-19",
-  "puzzleNum": 261,
+  "date": "2026-12-20",
+  "puzzleNum": 262,
   "easy": {
-    "start": "Chalk Farm",
-    "end": "Stonebridge Park"
+    "start": "Neasden",
+    "end": "Kew Gardens"
   },
   "hard": {
-    "start": "Ravenscourt Park",
-    "end": "Colliers Wood"
+    "start": "Putney Bridge",
+    "end": "Clapham Common"
   }
 }

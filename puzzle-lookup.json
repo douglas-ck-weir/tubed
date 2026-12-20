@@ -1,4 +1,15 @@
 {
+  "2026-12-19": {
+    "puzzleNum": 261,
+    "easy": {
+      "start": "Chalk Farm",
+      "end": "Stonebridge Park"
+    },
+    "hard": {
+      "start": "Ravenscourt Park",
+      "end": "Colliers Wood"
+    }
+  },
   "2026-12-18": {
     "puzzleNum": 260,
     "easy": {
@@ -646,28 +657,6 @@
     "hard": {
       "start": "Baker Street",
       "end": "Hackney Central"
-    }
-  },
-  "2026-10-20": {
-    "puzzleNum": 201,
-    "easy": {
-      "start": "Lewisham",
-      "end": "Cannon Street"
-    },
-    "hard": {
-      "start": "Hendon Central",
-      "end": "Manor House"
-    }
-  },
-  "2026-12-19": {
-    "puzzleNum": 261,
-    "easy": {
-      "start": "Chalk Farm",
-      "end": "Stonebridge Park"
-    },
-    "hard": {
-      "start": "Ravenscourt Park",
-      "end": "Colliers Wood"
     }
   },
   "2026-12-20": {
@@ -1647,6 +1636,17 @@
     "hard": {
       "start": "Turnpike Lane",
       "end": "Clapham North"
+    }
+  },
+  "2027-03-19": {
+    "puzzleNum": 351,
+    "easy": {
+      "start": "East Finchley",
+      "end": "Walthamstow Central"
+    },
+    "hard": {
+      "start": "Latimer Road",
+      "end": "Stratford International"
     }
   }
 }
