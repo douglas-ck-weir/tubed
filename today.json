@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-20",
-  "puzzleNum": 262,
+  "date": "2026-12-21",
+  "puzzleNum": 263,
   "easy": {
-    "start": "Neasden",
-    "end": "Kew Gardens"
+    "start": "Bromley-by-Bow",
+    "end": "Caledonian Road"
   },
   "hard": {
-    "start": "Putney Bridge",
-    "end": "Clapham Common"
+    "start": "Richmond",
+    "end": "Clapham South"
   }
 }
