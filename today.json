@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-22",
-  "puzzleNum": 264,
+  "date": "2026-12-23",
+  "puzzleNum": 265,
   "easy": {
-    "start": "Leicester Square",
-    "end": "Cannon Street"
+    "start": "Covent Garden",
+    "end": "Liverpool Street"
   },
   "hard": {
-    "start": "Upton Park",
-    "end": "Shadwell"
+    "start": "Gloucester Road",
+    "end": "New Cross Gate"
   }
 }
