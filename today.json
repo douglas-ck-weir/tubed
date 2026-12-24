@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-23",
-  "puzzleNum": 265,
+  "date": "2026-12-24",
+  "puzzleNum": 266,
   "easy": {
-    "start": "Covent Garden",
-    "end": "Liverpool Street"
+    "start": "Elephant & Castle",
+    "end": "Island Gardens"
   },
   "hard": {
-    "start": "Gloucester Road",
-    "end": "New Cross Gate"
+    "start": "Ealing Broadway",
+    "end": "Finsbury Park"
   }
 }
