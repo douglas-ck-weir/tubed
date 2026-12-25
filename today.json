@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-24",
-  "puzzleNum": 266,
+  "date": "2026-12-25",
+  "puzzleNum": 267,
   "easy": {
-    "start": "Elephant & Castle",
-    "end": "Island Gardens"
+    "start": "Brent Cross",
+    "end": "Blackhorse Road"
   },
   "hard": {
-    "start": "Ealing Broadway",
-    "end": "Finsbury Park"
+    "start": "Stratford International",
+    "end": "Embankment"
   }
 }

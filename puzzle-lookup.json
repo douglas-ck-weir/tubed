@@ -1,4 +1,15 @@
 {
+  "2026-12-24": {
+    "puzzleNum": 266,
+    "easy": {
+      "start": "Elephant & Castle",
+      "end": "Island Gardens"
+    },
+    "hard": {
+      "start": "Ealing Broadway",
+      "end": "Finsbury Park"
+    }
+  },
   "2026-12-23": {
     "puzzleNum": 265,
     "easy": {
@@ -646,28 +657,6 @@
     "hard": {
       "start": "Stonebridge Park",
       "end": "Willesden Green"
-    }
-  },
-  "2026-10-25": {
-    "puzzleNum": 206,
-    "easy": {
-      "start": "Aldgate",
-      "end": "Oxford Circus"
-    },
-    "hard": {
-      "start": "Westferry",
-      "end": "Charing Cross"
-    }
-  },
-  "2026-12-24": {
-    "puzzleNum": 266,
-    "easy": {
-      "start": "Elephant & Castle",
-      "end": "Island Gardens"
-    },
-    "hard": {
-      "start": "Ealing Broadway",
-      "end": "Finsbury Park"
     }
   },
   "2026-12-25": {
@@ -1647,6 +1636,17 @@
     "hard": {
       "start": "Tooting Bec",
       "end": "St. John's Wood"
+    }
+  },
+  "2027-03-24": {
+    "puzzleNum": 356,
+    "easy": {
+      "start": "High Street Kensington",
+      "end": "Elephant & Castle"
+    },
+    "hard": {
+      "start": "Clapham Common",
+      "end": "Kew Gardens"
     }
   }
 }
