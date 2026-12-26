@@ -1,4 +1,15 @@
 {
+  "2026-12-25": {
+    "puzzleNum": 267,
+    "easy": {
+      "start": "Brent Cross",
+      "end": "Blackhorse Road"
+    },
+    "hard": {
+      "start": "Stratford International",
+      "end": "Embankment"
+    }
+  },
   "2026-12-24": {
     "puzzleNum": 266,
     "easy": {
@@ -646,28 +657,6 @@
     "hard": {
       "start": "Queen's Park",
       "end": "Crystal Palace"
-    }
-  },
-  "2026-10-26": {
-    "puzzleNum": 207,
-    "easy": {
-      "start": "Wimbledon Park",
-      "end": "Holborn"
-    },
-    "hard": {
-      "start": "Stonebridge Park",
-      "end": "Willesden Green"
-    }
-  },
-  "2026-12-25": {
-    "puzzleNum": 267,
-    "easy": {
-      "start": "Brent Cross",
-      "end": "Blackhorse Road"
-    },
-    "hard": {
-      "start": "Stratford International",
-      "end": "Embankment"
     }
   },
   "2026-12-26": {
@@ -1647,6 +1636,17 @@
     "hard": {
       "start": "Clapham Common",
       "end": "Kew Gardens"
+    }
+  },
+  "2027-03-25": {
+    "puzzleNum": 357,
+    "easy": {
+      "start": "Queensway",
+      "end": "Tottenham Hale"
+    },
+    "hard": {
+      "start": "Northfields",
+      "end": "Custom House for ExCel"
     }
   }
 }

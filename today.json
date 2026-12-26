@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-25",
-  "puzzleNum": 267,
+  "date": "2026-12-26",
+  "puzzleNum": 268,
   "easy": {
-    "start": "Brent Cross",
-    "end": "Blackhorse Road"
+    "start": "Bermondsey",
+    "end": "Hampstead"
   },
   "hard": {
-    "start": "Stratford International",
-    "end": "Embankment"
+    "start": "Euston Square",
+    "end": "Westferry"
   }
 }
