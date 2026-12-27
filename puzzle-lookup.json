@@ -1,4 +1,15 @@
 {
+  "2026-12-26": {
+    "puzzleNum": 268,
+    "easy": {
+      "start": "Bermondsey",
+      "end": "Hampstead"
+    },
+    "hard": {
+      "start": "Euston Square",
+      "end": "Westferry"
+    }
+  },
   "2026-12-25": {
     "puzzleNum": 267,
     "easy": {
@@ -646,28 +657,6 @@
     "hard": {
       "start": "Victoria",
       "end": "Preston Road"
-    }
-  },
-  "2026-10-27": {
-    "puzzleNum": 208,
-    "easy": {
-      "start": "North Greenwich",
-      "end": "Kings Cross St. Pancras"
-    },
-    "hard": {
-      "start": "Queen's Park",
-      "end": "Crystal Palace"
-    }
-  },
-  "2026-12-26": {
-    "puzzleNum": 268,
-    "easy": {
-      "start": "Bermondsey",
-      "end": "Hampstead"
-    },
-    "hard": {
-      "start": "Euston Square",
-      "end": "Westferry"
     }
   },
   "2026-12-27": {
@@ -1647,6 +1636,17 @@
     "hard": {
       "start": "Northfields",
       "end": "Custom House for ExCel"
+    }
+  },
+  "2027-03-26": {
+    "puzzleNum": 358,
+    "easy": {
+      "start": "Bethnal Green",
+      "end": "Mansion House"
+    },
+    "hard": {
+      "start": "Notting Hill Gate",
+      "end": "Preston Road"
     }
   }
 }

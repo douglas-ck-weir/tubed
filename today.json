@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-26",
-  "puzzleNum": 268,
+  "date": "2026-12-27",
+  "puzzleNum": 269,
   "easy": {
-    "start": "Bermondsey",
-    "end": "Hampstead"
+    "start": "West Kensington",
+    "end": "Brixton"
   },
   "hard": {
-    "start": "Euston Square",
-    "end": "Westferry"
+    "start": "Tottenham Court Road",
+    "end": "Hackney Central"
   }
 }
