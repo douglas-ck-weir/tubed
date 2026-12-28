@@ -1,4 +1,15 @@
 {
+  "2026-12-27": {
+    "puzzleNum": 269,
+    "easy": {
+      "start": "West Kensington",
+      "end": "Brixton"
+    },
+    "hard": {
+      "start": "Tottenham Court Road",
+      "end": "Hackney Central"
+    }
+  },
   "2026-12-26": {
     "puzzleNum": 268,
     "easy": {
@@ -646,28 +657,6 @@
     "hard": {
       "start": "Willesden Junction",
       "end": "Tooting Broadway"
-    }
-  },
-  "2026-10-28": {
-    "puzzleNum": 209,
-    "easy": {
-      "start": "Old Street",
-      "end": "Hammersmith"
-    },
-    "hard": {
-      "start": "Victoria",
-      "end": "Preston Road"
-    }
-  },
-  "2026-12-27": {
-    "puzzleNum": 269,
-    "easy": {
-      "start": "West Kensington",
-      "end": "Brixton"
-    },
-    "hard": {
-      "start": "Tottenham Court Road",
-      "end": "Hackney Central"
     }
   },
   "2026-12-28": {
@@ -1647,6 +1636,17 @@
     "hard": {
       "start": "Notting Hill Gate",
       "end": "Preston Road"
+    }
+  },
+  "2027-03-27": {
+    "puzzleNum": 359,
+    "easy": {
+      "start": "Fulham Broadway",
+      "end": "Blackhorse Road"
+    },
+    "hard": {
+      "start": "Shepherd's Bush Market",
+      "end": "Wood Green"
     }
   }
 }

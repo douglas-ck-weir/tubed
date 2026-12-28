@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-27",
-  "puzzleNum": 269,
+  "date": "2026-12-28",
+  "puzzleNum": 270,
   "easy": {
-    "start": "West Kensington",
-    "end": "Brixton"
+    "start": "Canning Town",
+    "end": "Victoria"
   },
   "hard": {
-    "start": "Tottenham Court Road",
-    "end": "Hackney Central"
+    "start": "Arsenal",
+    "end": "Wimbledon"
   }
 }
