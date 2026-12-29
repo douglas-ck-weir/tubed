@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-28",
-  "puzzleNum": 270,
+  "date": "2026-12-29",
+  "puzzleNum": 271,
   "easy": {
-    "start": "Canning Town",
-    "end": "Victoria"
+    "start": "St. James's Park",
+    "end": "St. Paul's"
   },
   "hard": {
-    "start": "Arsenal",
-    "end": "Wimbledon"
+    "start": "East Putney",
+    "end": "Tufnell Park"
   }
 }
