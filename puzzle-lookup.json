@@ -1,4 +1,15 @@
 {
+  "2026-12-29": {
+    "puzzleNum": 271,
+    "easy": {
+      "start": "St. James's Park",
+      "end": "St. Paul's"
+    },
+    "hard": {
+      "start": "East Putney",
+      "end": "Tufnell Park"
+    }
+  },
   "2026-12-28": {
     "puzzleNum": 270,
     "easy": {
@@ -646,28 +657,6 @@
     "hard": {
       "start": "Colliers Wood",
       "end": "Neasden"
-    }
-  },
-  "2026-10-30": {
-    "puzzleNum": 211,
-    "easy": {
-      "start": "Vauxhall",
-      "end": "Russell Square"
-    },
-    "hard": {
-      "start": "Barons Court",
-      "end": "Golders Green"
-    }
-  },
-  "2026-12-29": {
-    "puzzleNum": 271,
-    "easy": {
-      "start": "St. James's Park",
-      "end": "St. Paul's"
-    },
-    "hard": {
-      "start": "East Putney",
-      "end": "Tufnell Park"
     }
   },
   "2026-12-30": {
@@ -1647,6 +1636,17 @@
     "hard": {
       "start": "Stratford International",
       "end": "Hendon Central"
+    }
+  },
+  "2027-03-29": {
+    "puzzleNum": 361,
+    "easy": {
+      "start": "Holland Park",
+      "end": "Holloway Road"
+    },
+    "hard": {
+      "start": "Manor House",
+      "end": "Aldgate"
     }
   }
 }

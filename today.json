@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-29",
-  "puzzleNum": 271,
+  "date": "2026-12-30",
+  "puzzleNum": 272,
   "easy": {
-    "start": "St. James's Park",
-    "end": "St. Paul's"
+    "start": "Cannon Street",
+    "end": "Holborn"
   },
   "hard": {
-    "start": "East Putney",
-    "end": "Tufnell Park"
+    "start": "Caledonian Road",
+    "end": "Wembley Central"
   }
 }
