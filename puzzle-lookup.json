@@ -1,4 +1,15 @@
 {
+  "2026-12-31": {
+    "puzzleNum": 273,
+    "easy": {
+      "start": "Harrow & Wealdstone",
+      "end": "Mornington Crescent"
+    },
+    "hard": {
+      "start": "East India",
+      "end": "Parsons Green"
+    }
+  },
   "2026-12-30": {
     "puzzleNum": 272,
     "easy": {
@@ -646,28 +657,6 @@
     "hard": {
       "start": "Queensway",
       "end": "Clapham South"
-    }
-  },
-  "2026-11-01": {
-    "puzzleNum": 213,
-    "easy": {
-      "start": "Baker Street",
-      "end": "Putney Bridge"
-    },
-    "hard": {
-      "start": "Custom House for ExCel",
-      "end": "Hackney Central"
-    }
-  },
-  "2026-12-31": {
-    "puzzleNum": 273,
-    "easy": {
-      "start": "Harrow & Wealdstone",
-      "end": "Mornington Crescent"
-    },
-    "hard": {
-      "start": "East India",
-      "end": "Parsons Green"
     }
   },
   "2027-01-01": {
@@ -1647,6 +1636,17 @@
     "hard": {
       "start": "East Finchley",
       "end": "Chiswick Park"
+    }
+  },
+  "2027-03-31": {
+    "puzzleNum": 363,
+    "easy": {
+      "start": "Kentish Town",
+      "end": "Leyton"
+    },
+    "hard": {
+      "start": "Kings Cross St. Pancras",
+      "end": "Crossharbour"
     }
   }
 }

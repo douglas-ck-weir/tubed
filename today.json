@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-31",
-  "puzzleNum": 273,
+  "date": "2027-01-01",
+  "puzzleNum": 274,
   "easy": {
-    "start": "Harrow & Wealdstone",
-    "end": "Mornington Crescent"
+    "start": "Dollis Hill",
+    "end": "Plaistow"
   },
   "hard": {
-    "start": "East India",
-    "end": "Parsons Green"
+    "start": "Archway",
+    "end": "Maida Vale"
   }
 }
