@@ -1,12 +1,12 @@
 {
-  "date": "2027-01-01",
-  "puzzleNum": 274,
+  "date": "2027-01-02",
+  "puzzleNum": 275,
   "easy": {
-    "start": "Dollis Hill",
-    "end": "Plaistow"
+    "start": "Angel",
+    "end": "Tower Gateway"
   },
   "hard": {
-    "start": "Archway",
-    "end": "Maida Vale"
+    "start": "East Finchley",
+    "end": "South Kensington"
   }
 }
